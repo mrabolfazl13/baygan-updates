@@ -7,10 +7,10 @@
     "update_policy": "optional",
     "release_channel": "stable",
     "download_url": "https://cafebazaar.ir/app/ir.sandiyar.vault",
-    "sha256": "8fa1559b8455a9d1bd44d0e08179f094e20868d500faf0d7e5ea5e7f5767a640",
+    "sha256": "a496f209f835d64076b1137689d9c026b0d4297b932f6a70d14c7e1fcacfabc8",
     "release_notes": "نسخه ۱.۰.۱: مرکز به‌روزرسانی امن، بررسی خودکار قابل خاموش‌کردن و انتقال به کافه‌بازار. مدارک همچنان فقط روی دستگاه می‌مانند.",
-    "published_at": "2026-11-28T05:50:33Z",
+    "published_at": "2026-11-28T05:57:46Z",
     "version_code": 2
   },
-  "manifest_signature": "TVeuOkvvW+yUGIRqNNsa06Cv6JwSfIsPrDDGbXNjApU+9yznY6MPGvA5noKLb3ZTtCeso4Rm60ngTAWvxPuSBzR68ooLOsJ4Ybbwwqv+oOG/Z/UvhydqdwV6rvMdZlO8iWC0B//GltwCHPBwEUyWoPeuFlRx91lcGiLn2yw+cBZ915Dnkq8VXo6GY/1cCmVpfX77riKCsP1WRC9/0axEwTwi0T83ZjkEDPudbu5FsdFIqVMMcZa1bXZbhi3waG99pJpZmcdwMf3DvSpFKW83bQYhcRGMZcuKWByiJWfacRqwOQcZHEXkJD2JpQU/Gn6sXZlkjX2WbebjkbdTvc2DL/1mLTlWIlfJeETdyfIz40sVFewY8I9SkRxBzIIT+HIrOtVhOOEV0ECWQ/KsXzl0z/SoDqyExw+qPbCKYJh9TCs6nxxuLpGybAMEz+Hy5KI16jVpqgH2yo3QMS3vd0uswD/dd0jeQUrRcZQkSapzvi8pB6c9jE30XXC+bdN9cht1"
+  "manifest_signature": "vZ9/zsfotiion/ZRF93L1TnPBzJnbFoPiPRy4vFwRXwpoMLq8ParNjU1Gx6S7LxmYtd8atX7OuysarTAjCXjKroewx8atdwdbuGyH/IoJ5NiIc2H1mhAmae/whTi1lkULp2vV/6gevskzxsTdvaXXmU0VuioC9UuZUYtmzrq6tQfh+mfPZd/lN/UwOVe3ZwX/PfK8jLufJHu8DSr7ErBLAXkDI0S+BK8zLk55q5IrQgbbqsnao8e42qiAKkac6LfhM6Gas6t+YsMBra3wzYTen1upJxNbvSL6EJeGLE9An35eNe22NtUoHR5Eq/DZpiiHye1kizVLyCUbh1/2rEM5gyED41jphqUV7I7XReyQIyhTtWVQ61JT5YLQYj1yyKktX4LPJt2Mxud5qTP7JI/GHG7tf7gdj+Y3TGveng3fdAAz6LDw4pg1iqwMaAYpfG7w9tODfuMqUUyfrJuErNBRcsSSXn/E+87768I2Mxovi5vYeXLL6VI/ofRMWSB2EIU"
 }
