@@ -2,15 +2,15 @@
   "payload": {
     "product_id": "baygan",
     "platform": "android",
-    "latest_version": "1.0.1",
+    "latest_version": "1.0.2",
     "force_update": false,
     "update_policy": "optional",
     "release_channel": "stable",
     "download_url": "https://cafebazaar.ir/app/ir.sandiyar.vault",
-    "sha256": "43a95d772d21830370e75a1474cea48146ea52109832cd8aea98c9cfafb8312e",
-    "release_notes": "نسخه ۱.۰.۱: مرکز به‌روزرسانی امن، بررسی خودکار قابل خاموش‌کردن و انتقال به کافه‌بازار. مدارک همچنان فقط روی دستگاه می‌مانند.",
-    "published_at": "2026-11-28T06:13:28Z",
-    "version_code": 2
+    "sha256": "a012f1ffa50abbcc3aabe5eb6d600631430e329cd301dc3e0420deb8803f4254",
+    "release_notes": "نسخه ۱.۰.۲: رفع کرش صفحه نمایش فایل و پایداری بازکردن PDF/تصویر. مدارک فقط روی دستگاه می‌مانند.",
+    "published_at": "2026-11-30T20:16:46Z",
+    "version_code": 3
   },
-  "manifest_signature": "rx9La7ieW9I6qL5w7r0CL65DN7MfR573nmMLMVhoEQSIxW1Wlri/qYAxQySFoxC4fqmcG2vEAiLRN73Y9cqwc/2yyepT3otiTX521QLl/JELoB7boRA1YtOsdKkEGa/5mcpTsYM7h7RLJ1GNC/T8KJi46UWfZVXaXB9zxdc8RO0w9J1gZimbqKgqVI+87BrzHA+nVRgmgihm9eaiSayLYARzuLte7JrhYfHyKxP7/iGMUOh+kT0RvCb3UQs8Z/v9zim7+tstE4lir8v/8PdTbiUaAWV7FvkSIrOm86GGsXWFxGVpX3XAdK/kPSnnd2+tVBsEEEO0ODWdi4mD6DOeuQvlEEFd2IFShkHzHLoPFNFxbIUWkemGNdMchJZC0APlhMP4r96jmDYe6PBnjS4CM4pdwoRe+qipNzaBMv9aBzebAwQnmoZp0K7oDEfKTH863L7TqYwLg9s9nLPUwDvH8q3sRHqWxdTpUjIsRMDJsb89/kmECeFWmUjRaSB6YkUh"
+  "manifest_signature": "S4z0wDwCslXG0Y3q6K1NyW3RoPeTXet5/tvORo7t2P1QEXKH8F9xpOEh7AqvIIRdWeRkXuk/CJiGE4DMg3HT1h0p56rpA4V5KJm2BLnGc6pFi0hNyNKKkMNJwgIonmr/PAX30gnuyq6SB8JQ58+D2LBKTYhkJYCH7eUtpLQCtk46mPBB6MyP5UBzLwvpZ1pc0xNanZdeRDwB34aYsW9J7BOeF7hBqrMbxG2aNrD0HwWTOxfPSDeYJioiofBTjnt+jM3jysT0/jSvKnrwHGIKaS0cWzxzxmLKH/qAq+G0Nxtrxj1oU+vCH9My+6XYy744MDgTuf1g1rWfLts6Bii1OsBp6UHn9rGFOqkuMhxh8/ZtY7zh75nnFyKNWHQUFS4cWVIKkRDsHqq5L+Ul8F7b0QNgQuKhzsUEL0tnUMBfAK1bds7bWz7y7G3kyHZ9hlTiqtubHcO13Mym/0GRmZ/6t0H8miqs34/IpicQzFnpabbG6/K/iWiHdOu9zrGWcv7e"
 }
